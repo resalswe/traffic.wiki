@@ -1,4 +1,4 @@
-# Real-time monitoring and redirection of traffic
+## Real-time monitoring and redirection of traffic
 The goal of the system is to alleviate heavy traffic roads segments in real-time by redirecting traffic to alternate routes. In addition to load balancing the road network this has other benefits as lower the time it takes to reach a destination, lower the pollution in the congested area, save fuel, etc. If we are looking at this from a higher abstraction it will also save money since people will not waste time in the car, lower fuel costs, etc.
 
 Typical use case that this system should handle are:
@@ -9,8 +9,8 @@ Typical use case that this system should handle are:
 The cases above is essentially the following from a system perspective: No knowledge of end-to-end route, Knowledge of the end-to-end route. In addition to these two case we can also have partial knowledge of end-to-end route. The partial case occurs when the system proposes a redirection as explained in the first case.
 
 Below follows links to System descriptions, Guides and links.
-## System overview
+### System overview
 
-## Guides
+### Guides
 
 ## Links

@@ -1,0 +1,14 @@
+# Real-time monitoring and redirection of traffic
+The goal of the system is to alleviate heavy traffic roads segments in real-time by redirecting traffic to alternate routes. In addition to load balancing the road network this has other benefits as lower the time it takes to reach a destination, lower the pollution in the congested area, save fuel, etc. If we are looking at this from a higher abstraction it will also save money since people will not waste time in the car, lower fuel costs, etc.
+
+Typical questions that this system answers are:
+* Lisa drives in her car and approaches an intersection where she has three alternative routes to take. Her intention is to continue forward. However, before she reaches the intersection the system informs her that an accident has happened on the road segment a head. In addition it also proposes an alternative route to circumvent the accident. Note: The system do not know where Lisa is traveling as such it cannot optimize her route.
+* Arne sits down in his car and plots the destination he want to reach on his phone. The system chooses shorts and fastest route using both current and history data. He get his information and starts his travel.
+* Karl wants to travel by car from point *A* to point *B* in a city and he wants to reach point *B* before say 12.00. He asks the system in the morning, around 08.00, which time do I need to leave so that I can reach *B* in time. The system informs him that 10.30 is a good time to start then you will reach *B* approximately 11.52. In addition these alternative looks promising. The system notes the choice of start time and if a change in traffic condition occur Karl is informed. 
+
+Below follows links to System descriptions, Guides and links.
+## System
+
+## Guides
+
+## Links

@@ -9,7 +9,7 @@ Typical use case that this system should handle are:
 The cases above is essentially the following from a system perspective: No knowledge of end-to-end route, Knowledge of the end-to-end route. In addition to these two case we can also have partial knowledge of end-to-end route. The partial case occurs when the system proposes a redirection as explained in the first case.
 
 Below follows links to System descriptions, Guides and links.
-## System view
+## System overview
 
 ## Guides
 

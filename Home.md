@@ -6,7 +6,7 @@ Typical use case that this system should handle are:
 * Arne sits down in his car and plots the destination he want to reach on his phone. The system chooses shorts and fastest route using both current and history data. He get his information and starts his travel.
 * Karl wants to travel by car from point *A* to point *B* in a city and he wants to reach point *B* before say 12.00. He asks the system in the morning, around 08.00, which time do I need to leave so that I can reach *B* in time. The system informs him that 10.30 is a good time to start then you will reach *B* approximately 11.52. In addition it also provides promising alternatives. The system notes the choice of start time and if a change in traffic condition occur Karl is informed to take further action. 
 
-The cases above is essentially the following from a system perspective: No knowledge of end-to-end route, Knowledge of the end-to-end route. In addition to these two case we can also have partial knowledge of end-to-end route. The partial case occurs when the system proposes a redirection as explained in the first case.
+The cases above are essentially the following from a system perspective: No, partial and complete knowledge of the end-to-end route. The case with partial knowledge can occur when the system proposes a redirection and do now know the destination of the vehicle.
 
 Below follows links to System descriptions, Guides and links.
 ### System overview

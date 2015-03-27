@@ -14,3 +14,7 @@ Below follows links to System descriptions, Guides and links.
 ### Guides
 
 ### Links
+
+#### Traffic monitoring
+- [Intelligent Transport System](http://en.wikipedia.org/wiki/Intelligent_transportation_system) wiki page.
+- 

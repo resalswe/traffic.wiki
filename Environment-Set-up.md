@@ -29,7 +29,7 @@ Below follows a step by step guide how to obtain, configure and build the source
     * In the options segment uncomment *Copy projects into workspace*
     * In the projects segment check the wsn project.
     * Then select *Finish*.
-6. Import Project set **[Optional]**
+6. Import Project Set **[Optional]**
     * From the *File* menu choose menu item *Import*.
     * From the alternatives show select *Team Project Set*.
     * An team project set window is shown: In this window select file and browse *conf* directory in the source repository and select the file *wsn.psf* 

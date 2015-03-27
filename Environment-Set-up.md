@@ -22,3 +22,10 @@ Below follows a step by step guide how to obtain, configure and build the source
     * From the alternatives shown select *Existing Project into workspace*.
     * An import window is shown. In this window select archive file and browse to the 3rdParty directory in the source repository and select MiXiM-2.3.zip.
     * Then select *Finish*
+5. Next step is to import WSN.
+    * From the *File* menu choose menu item *Import*.
+    * From the alternatives show select *Existing Project into workspace*.
+    * An import window is shown. In this window select root directory browse and select the root directory of the git source code.
+    * In the options segment uncomment *Copy projects into workspace*
+    * In the projects segment check the wsn project.
+    * Then select *Finish* 

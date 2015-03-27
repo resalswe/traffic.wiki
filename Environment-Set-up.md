@@ -15,7 +15,7 @@ Below follows a step by step guide how to obtain, configure and build the source
 
 1. Open the omnet++ IDE from the terminal.<br>
     **$>** *omnepp*
-2. Select the workspace directory to where the cloned source code is located i.e. in *dir*.
+2. Select the workspace directory to where the cloned git source code is located.
 3. In the omen IDE a question to import omnet++ examples and the *Inet* extension is ask. None of these are required.
 4. Next we need to import MiXiM.
     * From the *File* menu choose menu item *Import*.

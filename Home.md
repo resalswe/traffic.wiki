@@ -1,4 +1,4 @@
-## Real-time monitoring and redirection of traffic
+## Real-time monitoring and redirection of vehicle traffic
 The goal of the system is to alleviate heavy traffic roads segments in real-time by redirecting traffic to alternate routes. In addition to load balancing the road network this has other benefits as lower the time it takes to reach a destination, lower the pollution in the congested area, save fuel, etc. If we are looking at this from a higher abstraction it will also save money since people will not waste time in the car, lower fuel costs, etc.
 
 Typical use case that this system should handle are:
@@ -15,6 +15,10 @@ Below follows links to System descriptions, Guides and links.
 
 ### Links
 
-#### Traffic monitoring
-- [Intelligent Transport System](http://en.wikipedia.org/wiki/Intelligent_transportation_system) wiki page.
-- 
+#### Intelligent Transport System (ITS)
+* [Wiki page for ITS](http://en.wikipedia.org/wiki/Intelligent_transportation_system)
+* [ETSI page for ITS](http://www.etsi.org/technologies-clusters/technologies/intelligent-transport)
+
+#### Wireless Sensor Networks (WSN)
+* [Acoustic Sensor Network for Vehicle Traffic Monitoring](http://www.thinkmind.org/index.php?view=article&articleid=vehicular_2012_1_10_60034)
+* []

@@ -22,3 +22,5 @@ Below follows links to System descriptions, Guides and links.
 #### Wireless Sensor Networks (WSN)
 * [Acoustic Sensor Network for Vehicle Traffic Monitoring](http://www.thinkmind.org/index.php?view=article&articleid=vehicular_2012_1_10_60034)
 * [Traffic Surveillance by Wireless Sensor Networks: Final Report](http://www.its.berkeley.edu/publications/UCB/2007/PRR/UCB-ITS-PRR-2007-4.pdf)
+* [Wireless Sensor Networks to Improve Road Monitoring](http://cdn.intechopen.com/pdfs-wm/37868.pdf)
+* [￼A wireless sensor network for traffic surveillance](http://www.laas.fr/files/LAAS/40ans_LAAS-CNRS_Varaiya_Conf.pdf)

@@ -12,14 +12,14 @@ Below follows links to System descriptions, Guides and links.
 ### System overview
 
 ### Guides
-* [Development Set-up](https://github.com/resalswe/traffic/wiki/Environment-Set-up)
+* [Development Set-up](https://github.com/resalswe/traffic/wiki/Environment-Set-up) [Update needed]
 
 ### Links
 
 #### Simulators
 * [Omnet++](http://www.omnetpp.org) is a discrete event simulator.
 * [MiXiM](http://mixim.sourceforge.net) is an OMNeT++ modeling framework created for mobile and fixed wireless networks.
-* [Veins](http://veins.car2x.org) is an OMNeT++ modeling framework for running vehicular network simulations together with SUMO 
+* [Veins](http://veins.car2x.org) is an OMNeT++ modeling framework for running vehicular network simulations together with SUMO.
 * [Sumo](http://www.dlr.de/ts/en/desktopdefault.aspx/tabid-9883/16931_read-41000/) is a vehicular network simulator.
 
 #### Intelligent Transport System (ITS)
